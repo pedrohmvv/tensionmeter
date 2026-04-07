@@ -1,0 +1,18 @@
+Métrica,Valor
+Total de documentos,193
+Fontes únicas,8
+Tokens totais (corpus),82222
+Tokens médios por documento,426.0
+Sentenças médias por documento,1.0
+Entidades NER médias por documento,34.1
+Noun chunks únicos,171
+% sentimento negativo (XLM-RoBERTa),72.0%
+% sentimento negativo (VADER),66.3%
+Concordância XLM-RoBERTa × VADER,56.0%
+Cohen's Kappa (κ),0.135
+Fase predominante,escalation
+Narrativa predominante,political tension
+TI médio do corpus,35.8
+TI máximo (documento),67.1
+TI mínimo (documento),4.1
+DEFCON predominante,4
